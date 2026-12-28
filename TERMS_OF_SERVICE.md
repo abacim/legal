@@ -6,7 +6,7 @@ Draft / Taslak · 28.12.2026
 
 ## English
 
-**Provider** Mehmet Abacı · **Effective date** [date] · **Support** [private contact]
+**Provider** Mehmet Abacı · **Effective date** 28 December 2026 · **Support** crackthecodeleague@gmail.com
 
 ### Your account
 
@@ -24,7 +24,7 @@ You can stop using a single app by signing out. [Deleting your shared account](.
 
 ## Türkçe
 
-**Hizmet sağlayıcı** Mehmet Abacı · **Yürürlük tarihi** [tarih] · **Destek** [özel iletişim kanalı]
+**Hizmet sağlayıcı** Mehmet Abacı · **Yürürlük tarihi** 28 Aralık 2026 · **Destek** crackthecodeleague@gmail.com
 
 ### Hesabınız
 
