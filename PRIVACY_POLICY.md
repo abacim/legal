@@ -77,7 +77,7 @@ Politika değiştiğinde yeni metni ve yürürlük tarihini bu sayfada yayımlar
 **Crack The Code League · SightHunter · SpeedSight**  
 Review draft · 28 December 2026 · Effective date [date]  
 **Data controller** Mehmet Abacı  
-**Contact** [Pcrackthecodeleague@gmail.com]  
+**Contact** [crackthecodeleague@gmail.com]  
 **Request deletion of your shared account** [Request instructions](./ACCOUNT_DELETION.md)
 
 > **One account, three apps.** Register in any one of the three apps and use the same username and password to sign in to the other two. You do not need to register again. **Deleting your shared account ends access to that account and its linked progress in all three apps.**
