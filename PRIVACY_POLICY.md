@@ -3,7 +3,7 @@
 **Crack The Code League · SightHunter · SpeedSight**  
 İnceleme taslağı · 28 Aralık 2026 · Yürürlük tarihi [tarih]  
 **Veri sorumlusu** Mehmet Abacı  
-**İletişim** [Posta adresi ve özel başvuru e-postası]  
+**İletişim** [crackthecodeleague@gmail.com]  
 **Ortak hesabı silme talebi** [Başvuru adımları](./ACCOUNT_DELETION.md)
 
 > **Tek hesap, üç uygulama.** Hangi uygulamada kayıt olursanız olun, aynı kullanıcı adı ve şifreyle diğer ikisine de giriş yapabilirsiniz. Yeniden kayıt olmanız gerekmez. **Ortak hesabınızı sildiğinizde üç uygulamada da bu hesapla oturum açma ve hesaba bağlı ilerlemenize erişme imkânını kaybedersiniz.**
@@ -77,7 +77,7 @@ Politika değiştiğinde yeni metni ve yürürlük tarihini bu sayfada yayımlar
 **Crack The Code League · SightHunter · SpeedSight**  
 Review draft · 28 December 2026 · Effective date [date]  
 **Data controller** Mehmet Abacı  
-**Contact** [Postal address and private contact email]  
+**Contact** [Pcrackthecodeleague@gmail.com]  
 **Request deletion of your shared account** [Request instructions](./ACCOUNT_DELETION.md)
 
 > **One account, three apps.** Register in any one of the three apps and use the same username and password to sign in to the other two. You do not need to register again. **Deleting your shared account ends access to that account and its linked progress in all three apps.**
