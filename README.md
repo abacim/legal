@@ -22,9 +22,8 @@ Register in any of the three apps listed above and use the same username and pas
 
 If you only want to stop using one app, sign out or uninstall it. Your shared account will remain available in the other apps.
 
-1. Use the account deletion option in the app or follow the [account deletion instructions](./ACCOUNT_DELETION.md). One request covers all three apps.
-2. We verify that the request comes from the account holder or an authorised representative.
-3. For requests forwarded through GitHub Actions, we manually delete the shared account **within five business days after verification**. Submitting a request does not immediately delete the account.
+- **In the app — immediate.** When you select **Delete Account** in the app, your shared account is deleted immediately.
+- **[GitHub Issues](https://github.com/abacim/legal/issues) — within five business days.** Open a new issue to request deletion. We manually delete the shared account **within five business days of submission**.
 
 **Protect your information.** Do not post account details in public GitHub issues, comments or files. Never send a password or security answer in a support message.
 
@@ -46,8 +45,7 @@ Yukarıdaki uygulamalardan birine kayıt olduğunuzda aynı kullanıcı adı ve 
 
 Yalnızca bir uygulamayı kullanmayı bırakmak istiyorsanız o uygulamadan çıkış yapabilir veya uygulamayı cihazınızdan kaldırabilirsiniz. Ortak hesabınızı diğer uygulamalarda kullanmaya devam edebilirsiniz.
 
-1. Uygulamadaki hesap silme seçeneğini kullanın veya [hesap silme adımlarını](./ACCOUNT_DELETION.md) izleyin. Üç uygulama için tek talep yeterlidir.
-2. Talebin hesap sahibinden veya yetkili temsilcisinden geldiğini doğrularız.
-3. GitHub Actions üzerinden iletilen taleplerde ortak hesabı **doğrulama tamamlandıktan sonra en geç 5 iş günü içinde** manuel olarak sileriz. Talebi göndermek hesabı anında silmez.
+- **Uygulama içinden — anında.** Uygulamada **Hesabı Sil** seçeneğini kullandığınızda ortak hesabınız anında silinir.
+- **[GitHub Issues](https://github.com/abacim/legal/issues) üzerinden — en geç 5 iş günü içinde.** Yeni bir kayıt açarak talebinizi iletin. Ortak hesabınızı **talebinizi ilettiğiniz tarihten itibaren en geç 5 iş günü içinde** manuel olarak sileriz.
 
 **Bilgilerinizi koruyun.** Herkese açık GitHub kayıtlarında, yorumlarda veya dosyalarda hesap bilgilerinizi paylaşmayın. Destek mesajlarında şifrenizi veya güvenlik sorunuzun yanıtını göndermeyin.
